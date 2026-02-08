@@ -1,0 +1,5 @@
+简单的viewpage2，实现了图片轮播+点击可收藏/取消收藏功能
+！！ 注意 ！！
+传统ui设计模板(相对布局，用了com.tbuonomo.viewpagerdotsindicator.DotsIndicator包，效果是底部小圆点)
+用了viewmodel工厂模式
+其他感觉很简易的demo
